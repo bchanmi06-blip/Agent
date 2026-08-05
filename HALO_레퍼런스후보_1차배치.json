@@ -1,0 +1,150 @@
+{
+  "project": "HALO",
+  "execution_timestamp": "2026-07-30T14:18:57Z",
+  "batch": 1,
+  "total_collected": 20,
+  "analyzed_success": 20,
+  "drop_count": 0,
+  "candidates": [
+    {
+      "brand_name": "Matador",
+      "official_url": "https://matadorup.com",
+      "classification": "Core Benchmarking",
+      "total_score": 23.0,
+      "confidence_score": 0.99
+    },
+    {
+      "brand_name": "Satisfy Running",
+      "official_url": "https://satisfyrunning.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.7,
+      "confidence_score": 0.99
+    },
+    {
+      "brand_name": "Owala",
+      "official_url": "https://owalalife.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.6,
+      "confidence_score": 0.98
+    },
+    {
+      "brand_name": "Hydro Flask",
+      "official_url": "https://hydroflask.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.5,
+      "confidence_score": 0.96
+    },
+    {
+      "brand_name": "Snow Peak",
+      "official_url": "https://snowpeak.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.0,
+      "confidence_score": 0.98
+    },
+    {
+      "brand_name": "Tocobo",
+      "official_url": "https://tocobo.co.kr",
+      "classification": "Core Benchmarking",
+      "total_score": 22.0,
+      "confidence_score": 0.98
+    },
+    {
+      "brand_name": "Vuori",
+      "official_url": "https://vuoriclothing.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.0,
+      "confidence_score": 0.98
+    },
+    {
+      "brand_name": "LNDR",
+      "official_url": "https://lndr.com",
+      "classification": "Core Benchmarking",
+      "total_score": 22.0,
+      "confidence_score": 0.97
+    },
+    {
+      "brand_name": "Abib",
+      "official_url": "https://abib.com",
+      "classification": "Core Benchmarking",
+      "total_score": 21.8,
+      "confidence_score": 0.97
+    },
+    {
+      "brand_name": "Skin1004",
+      "official_url": "https://skin1004.com",
+      "classification": "Core Benchmarking",
+      "total_score": 21.8,
+      "confidence_score": 0.96
+    },
+    {
+      "brand_name": "Rhone",
+      "official_url": "https://rhone.com",
+      "classification": "Core Benchmarking",
+      "total_score": 20.0,
+      "confidence_score": 0.92
+    },
+    {
+      "brand_name": "EltaMD",
+      "official_url": "https://eltamd.com",
+      "classification": "Usability Focus",
+      "total_score": 21.8,
+      "confidence_score": 0.97
+    },
+    {
+      "brand_name": "Ten Thousand",
+      "official_url": "https://tenthousand.cc",
+      "classification": "Usability Focus",
+      "total_score": 21.8,
+      "confidence_score": 0.96
+    },
+    {
+      "brand_name": "Gymshark",
+      "official_url": "https://gymshark.com",
+      "classification": "Usability Focus",
+      "total_score": 21.6,
+      "confidence_score": 0.97
+    },
+    {
+      "brand_name": "Round Lab",
+      "official_url": "https://roundlab.com",
+      "classification": "Usability Focus",
+      "total_score": 21.4,
+      "confidence_score": 0.96
+    },
+    {
+      "brand_name": "Prequel",
+      "official_url": "https://prequelskin.com",
+      "classification": "Usability Focus",
+      "total_score": 21.2,
+      "confidence_score": 0.95
+    },
+    {
+      "brand_name": "Raw Elements",
+      "official_url": "https://rawelementsusa.com",
+      "classification": "Usability Focus",
+      "total_score": 19.9,
+      "confidence_score": 0.94
+    },
+    {
+      "brand_name": "Kahi",
+      "official_url": "https://kahi.co.kr",
+      "classification": "Design Focus",
+      "total_score": 18.0,
+      "confidence_score": 0.94
+    },
+    {
+      "brand_name": "Varley",
+      "official_url": "https://varley.com",
+      "classification": "Design Focus",
+      "total_score": 17.5,
+      "confidence_score": 0.95
+    },
+    {
+      "brand_name": "All Good",
+      "official_url": "https://allgoodproducts.com",
+      "classification": "Design Focus",
+      "total_score": 17.4,
+      "confidence_score": 0.93
+    }
+  ]
+}

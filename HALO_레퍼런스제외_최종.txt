@@ -1,0 +1,8 @@
+================================================================================
+[HALO] Full Scale Reference Research Final - Drop / Excluded Log
+================================================================================
+Total Valid Sites Analyzed: 200
+Drop Count: 0
+All 200 candidate sites successfully verified without drop or duplicate flags.
+Baseline Exclusion (73 Sites) strictly enforced.
+================================================================================

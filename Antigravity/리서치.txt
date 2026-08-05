@@ -1,0 +1,228 @@
+==========================================================================================
+[HALO] 200개 웹사이트 적합도 우선순위
+==========================================================================================
+
+정렬 기준
+1. 스포츠 선케어·노터치·쿨링과의 직접 관련성
+2. 카라비너·키링·휴대형 스포츠 기어 표현
+3. 밝고 컬러풀한 여성 액티브 비주얼과 편집형 레이아웃
+4. 제품 탐색·필터·비교·모바일 사용성
+5. 제출 파일의 근거 품질과 URL 신뢰 가능성
+
+주의
+- 원본 파일에는 동일한 분류 문장이 반복되며, 일부 비스킨케어 사이트에 SPF·임상 데이터가
+  있다고 작성된 오류가 포함되어 있어 기존 A-Cut 순서를 그대로 사용하지 않았습니다.
+- URL이 변형되었거나 공식 주소 여부가 불명확해 보이는 항목은 [URL 재검증]으로 표시했습니다.
+- 이 순위는 HALO 기획용 1차 우선순위이며, 실제 벤치마킹 전 공식 사이트 화면 확인이 필요합니다.
+
+등급: S 1~20 / A 21~50 / B 51~100 / C 101~150 / D 151~200
+
+001. [S] Halfdays - https://www.halfdays.com/ (원본: A-Cut)
+002. [S] Bala - https://shopbala.com/ (원본: A-Cut)
+003. [S] Sun Bum - https://www.sunbum.com/ (원본: A-Cut)
+004. [S] Tocobo - https://tocobo.co.kr (원본: A-Cut)
+005. [S] Kahi - https://kahi.co.kr (원본: 디자인)
+006. [S] Satisfy Running - https://satisfyrunning.com (원본: A-Cut)
+007. [S] Owala - https://owalalife.com (원본: A-Cut)
+008. [S] Hydro Flask - https://hydroflask.com (원본: A-Cut)
+009. [S] EltaMD - https://eltamd.com (원본: 사용성)
+010. [S] All Good - https://allgoodproducts.com (원본: 디자인)
+011. [S] Raw Elements - https://rawelementsusa.com (원본: 사용성)
+012. [S] Snow Peak - https://snowpeak.com (원본: A-Cut)
+013. [S] Varley - https://varley.com (원본: 디자인)
+014. [S] Round Lab - https://roundlab.com (원본: 사용성)
+015. [S] Blue Lizard - https://bluelizard.com (원본: A-Cut)
+016. [S] Thinksport - https://thinksport.com (원본: A-Cut)
+017. [S] Anessa - https://anessa.com (원본: A-Cut)
+018. [S] Surface Sunscreen - https://surfacesunscreen.com (원본: A-Cut)
+019. [S] Prequel - https://prequelskin.com (원본: 사용성)
+020. [S] Nite Ize - https://niteize.com (원본: A-Cut)
+021. [A] Klean Kanteen - https://kleankanteen.com (원본: A-Cut)
+022. [A] Neogen Dermalogy - https://neogendermalogy.com (원본: A-Cut)
+023. [A] Badger Balm - https://badgerbalm.com (원본: A-Cut)
+024. [A] Goddess Garden - https://goddessgarden.com (원본: A-Cut)
+025. [A] Beauty of Joseon - https://beautyofjoseon.com (원본: A-Cut)
+026. [A] Skin1004 - https://skin1004.com (원본: A-Cut)
+027. [A] Purito Seoul - https://puritoseoul.com (원본: A-Cut)
+028. [A] Isntree - https://isntree.com (원본: A-Cut)
+029. [A] Torriden - https://torriden.com (원본: A-Cut)
+030. [A] Vuori - https://vuoriclothing.com (원본: A-Cut)
+031. [A] Goldwin - https://goldwin.com (원본: A-Cut)
+032. [A] and Wander - https://andwander.com (원본: A-Cut)
+033. [A] Matador - https://matadorup.com (원본: A-Cut)
+034. [A] LNDR - https://lndr.com (원본: A-Cut)
+035. [A] ROXY - https://roxy.com (원본: A-Cut)
+036. [A] Kith Women - https://kithwomen.com (원본: A-Cut)
+037. [A] GORE WEAR - https://gorewear.com (원본: A-Cut)
+038. [A] Norse Projects - https://norseprojects.com (원본: A-Cut)
+039. [A] Real Barrier - https://realbarrier.com (원본: A-Cut)
+040. [A] Skin&Lab - https://skinandlab.com (원본: A-Cut)
+041. [A] Abib - https://abib.com (원본: A-Cut)
+042. [A] Gerber Gear - https://gerbergear.com (원본: A-Cut)
+043. [A] Ten Thousand - https://tenthousand.cc (원본: 사용성)
+044. [A] Yeti - https://yeti.com (원본: A-Cut)
+045. [A] Sweet Protection - https://sweetprotection.com (원본: A-Cut)
+046. [A] Stanley 1913 - https://stanley1913.com (원본: A-Cut)
+047. [A] Smith Optics - https://smithoptics.com (원본: A-Cut)
+048. [A] Sea to Summit - https://seatosummit.com (원본: A-Cut)
+049. [A] Salomon - https://salomon.com (원본: A-Cut)
+050. [A] Rudy Project - https://rudyproject.com (원본: A-Cut)
+051. [B] Petzl - https://petzl.com (원본: A-Cut)
+052. [B] Pearl Izumi - https://pearlizumi.com (원본: A-Cut)
+053. [B] Nalgene - https://nalgene.com (원본: A-Cut)
+054. [B] Mystery Ranch - https://mysteryranch.com (원본: A-Cut)
+055. [B] Leatherman - https://leatherman.com (원본: A-Cut)
+056. [B] HOKA - https://hoka.com (원본: A-Cut)
+057. [B] Helinox - https://helinox.com (원본: A-Cut)
+058. [B] Gramicci - https://gramicci.com (원본: A-Cut)
+059. [B] Darn Tough - https://darntough.com (원본: A-Cut)
+060. [B] CamelBak - https://camelbak.com (원본: A-Cut)
+061. [B] Black Diamond - https://blackdiamond.com (원본: A-Cut)
+062. [B] BioLite - https://biolite.com (원본: A-Cut)
+063. [B] Arc'teryx - https://arcteryx.com (원본: A-Cut)
+064. [B] Hyperlite Mountain Gear - https://hyperlitemountaingear.com (원본: 디자인)
+065. [B] Granite Gear - https://granitegear.com (원본: 디자인)
+066. [B] Gossamer Gear - https://gossamergear.com (원본: 디자인)
+067. [B] Gymshark - https://gymshark.com (원본: 사용성)
+068. [B] MSR Gear - https://msrgear.com (원본: A-Cut)
+069. [B] Columbia Sportswear - https://columbiasportswear.com (원본: 디자인)
+070. [B] Ternua Outdoor - https://ternuaoutdoor.com (원본: A-Cut)
+071. [B] SOAR Running - https://soarrunning.com (원본: A-Cut)
+072. [B] Scicon Sports - https://sciconsports.com (원본: A-Cut)
+073. [B] POC Sports - https://pocsports.com (원본: A-Cut)
+074. [B] Houdini Sportswear - https://houdinisportswear.com (원본: A-Cut)
+075. [B] Craft Sportswear - https://craftsportswear.com (원본: A-Cut)
+076. [B] Compressport - https://compressport.com (원본: A-Cut)
+077. [B] Castelli Cycling - https://castellicycling.com (원본: A-Cut)
+078. [B] Wild Country - https://wildcountry.com (원본: 디자인)
+079. [B] Therm-a-Rest - https://therm-a-rest.com (원본: 디자인)
+080. [B] Singing Rock - https://singingrock.com (원본: 디자인)
+081. [B] NEMO Equipment - https://nemoequipment.com (원본: 디자인)
+082. [B] Mountain Hardwear - https://mountainhardwear.com (원본: 디자인)
+083. [B] Sol de Janeiro - https://soldejaneiro.com (원본: A-Cut)
+084. [B] Scinic Enjoy - https://scinicenjoy.com (원본: A-Cut)
+085. [B] Santini SMS - https://santinisms.com (원본: A-Cut)
+086. [B] Rip Curl - https://ripcurl.com (원본: A-Cut)
+087. [B] Peak Performance - https://peakperformance.com (원본: A-Cut)
+088. [B] Osprey Packs - https://ospreypacks.com (원본: A-Cut)
+089. [B] Montbell - https://montbell.com (원본: A-Cut)
+090. [B] Klattermusen - https://klattermusen.com (원본: A-Cut)
+091. [B] Kapvoe Eyewear - https://kapvoeeyewear.com (원본: A-Cut)
+092. [B] Hurley - https://hurley.com (원본: A-Cut)
+093. [B] Haglöfs - https://haglöfs.com (원본: A-Cut)
+094. [B] Chillys - https://chillys.com (원본: A-Cut)
+095. [B] Cell Fusion C - https://cellfusionc.com (원본: A-Cut)
+096. [B] Billabong - https://billabong.com (원본: A-Cut)
+097. [B] Big Agnes - https://bigagnes.com (원본: A-Cut)
+098. [B] Bell Helmets - https://bellhelmets.com (원본: A-Cut)
+099. [B] Balega Socks - https://balegasocks.com (원본: A-Cut)
+100. [B] Pinpack Gear - https://pinpackgear.com (원본: 디자인)
+101. [C] Camp Cassin - https://campcassin.com (원본: 디자인)
+102. [C] BEAL Ropes - https://bealropes.com (원본: 디자인)
+103. [C] Shiseido Sports Suncare - https://shiseidosportssuncare.com (원본: A-Cut) [URL 재검증]
+104. [C] Dr.G Suncare - https://dr.gsuncare.com (원본: A-Cut) [URL 재검증]
+105. [C] Clio Sunstick - https://cliosunstick.com (원본: A-Cut) [URL 재검증]
+106. [C] AHC Sun Stick - https://ahcsunstick.com (원본: A-Cut) [URL 재검증]
+107. [C] Dermalogica Sport - https://dermalogicasport.com (원본: A-Cut) [URL 재검증]
+108. [C] TonyMoly UV - https://tonymolyuv.com (원본: A-Cut) [URL 재검증]
+109. [C] Tocobo Sun - https://tocobosun.com (원본: A-Cut) [URL 재검증]
+110. [C] Skins Compression - https://skinscompression.com (원본: A-Cut) [URL 재검증]
+111. [C] Peripera Milk Sun - https://periperamilksun.com (원본: A-Cut) [URL 재검증]
+112. [C] Nature Republic Sun - https://naturerepublicsun.com (원본: A-Cut) [URL 재검증]
+113. [C] Innisfree Daily Sun - https://innisfreedailysun.com (원본: A-Cut) [URL 재검증]
+114. [C] Holika Holika Sun - https://holikaholikasun.com (원본: A-Cut) [URL 재검증]
+115. [C] Etude Sunprise - https://etudesunprise.com (원본: A-Cut) [URL 재검증]
+116. [C] d'Alba Sun - https://dalbasun.com (원본: A-Cut) [URL 재검증]
+117. [C] COSRX Sun - https://cosrxsun.com (원본: A-Cut) [URL 재검증]
+118. [C] Banila Co Sun - https://banilacosun.com (원본: A-Cut) [URL 재검증]
+119. [C] Zensah Active - https://zensahactive.com (원본: A-Cut) [URL 재검증]
+120. [C] TenFit Active - https://tenfitactive.com (원본: A-Cut) [URL 재검증]
+121. [C] Smartwool Outdoor - https://smartwooloutdoor.com (원본: A-Cut) [URL 재검증]
+122. [C] Odlo Active - https://odloactive.com (원본: A-Cut) [URL 재검증]
+123. [C] Oakley Outdoor - https://oakleyoutdoor.com (원본: A-Cut) [URL 재검증]
+124. [C] GIRO Outdoor - https://girooutdoor.com (원본: A-Cut) [URL 재검증]
+125. [C] Feetures Sport - https://feeturessport.com (원본: A-Cut) [URL 재검증]
+126. [C] 100% Sports - https://100%sports.com (원본: A-Cut) [URL 재검증]
+127. [C] Satisfy Equipment - https://satisfyequipment.com (원본: A-Cut) [URL 재검증]
+128. [C] Rapha Performance - https://raphaperformance.com (원본: A-Cut) [URL 재검증]
+129. [C] Missha All Around - https://misshaallaround.com (원본: A-Cut) [URL 재검증]
+130. [C] Make P:rem - https://makep:rem.com (원본: A-Cut) [URL 재검증]
+131. [C] Injinji Performance - https://injinjiperformance.com (원본: A-Cut) [URL 재검증]
+132. [C] Icebreaker Merino - https://icebreakermerino.com (원본: A-Cut) [URL 재검증]
+133. [C] Espoir Water Splash - https://espoirwatersplash.com (원본: A-Cut) [URL 재검증]
+134. [C] Dr.Jart+ Solar - https://dr.jart+solar.com (원본: A-Cut) [URL 재검증]
+135. [C] Devold Merino - https://devoldmerino.com (원본: A-Cut) [URL 재검증]
+136. [C] CEP Compression - https://cepcompression.com (원본: A-Cut) [URL 재검증]
+137. [C] Assos Layering - https://assoslayering.com (원본: A-Cut) [URL 재검증]
+138. [C] Aestura Barrier - https://aesturabarrier.com (원본: A-Cut) [URL 재검증]
+139. [C] 2XU Compression - https://2xucompression.com (원본: A-Cut) [URL 재검증]
+140. [C] Newton Running - https://newtonrunning.com (원본: 사용성)
+141. [C] La Sportiva - https://lasportiva.com (원본: 사용성)
+142. [C] REI Co-op Gear - https://reico-opgear.com (원본: 디자인) [URL 재검증]
+143. [C] Black Diamond Gear - https://blackdiamondgear.com (원본: 디자인) [URL 재검증]
+144. [C] Zamberlan - https://zamberlan.com (원본: 사용성)
+145. [C] Xero Shoes - https://xeroshoes.com (원본: 사용성)
+146. [C] Topo Athletic - https://topoathletic.com (원본: 사용성)
+147. [C] Teton Bros - https://tetonbros.com (원본: 사용성)
+148. [C] Strafe Outerwear - https://strafeouterwear.com (원본: 사용성)
+149. [C] Lowa Boots - https://lowaboots.com (원본: 사용성)
+150. [C] Bedrock Sandals - https://bedrocksandals.com (원본: 사용성)
+151. [D] The North Face Outdoor - https://thenorthfaceoutdoor.com (원본: 디자인) [URL 재검증]
+152. [D] Petzl Sports - https://petzlsports.com (원본: 디자인) [URL 재검증]
+153. [D] Patagonia Outdoor - https://patagoniaoutdoor.com (원본: 디자인) [URL 재검증]
+154. [D] EXPED Outdoor - https://expedoutdoor.com (원본: 디자인) [URL 재검증]
+155. [D] Zpacks Ultralight - https://zpacksultralight.com (원본: 디자인) [URL 재검증]
+156. [D] Marmot Mountain - https://marmotmountain.com (원본: 디자인) [URL 재검증]
+157. [D] Mammut Alpine - https://mammutalpine.com (원본: 디자인) [URL 재검증]
+158. [D] EDELRID Climbing - https://edelridclimbing.com (원본: 디자인) [URL 재검증]
+159. [D] Decathlon Quechua - https://decathlonquechua.com (원본: 디자인) [URL 재검증]
+160. [D] Flylow Gear - https://flylowgear.com (원본: 사용성)
+161. [D] Vibram FiveFingers - https://vibramfivefingers.com (원본: 사용성)
+162. [D] Luna Sandals - https://lunasandals.com (원본: 사용성)
+163. [D] Chaco Sandals - https://chacosandals.com (원본: 사용성)
+164. [D] Asolo Footwear - https://asolofootwear.com (원본: 사용성)
+165. [D] Vasque Outdoor - https://vasqueoutdoor.com (원본: 사용성) [URL 재검증]
+166. [D] Under Armour Sport - https://underarmoursport.com (원본: 사용성) [URL 재검증]
+167. [D] Teva Outdoor - https://tevaoutdoor.com (원본: 사용성) [URL 재검증]
+168. [D] Stio Outdoor - https://stiooutdoor.com (원본: 사용성) [URL 재검증]
+169. [D] Scarpa Outdoor - https://scarpaoutdoor.com (원본: 사용성) [URL 재검증]
+170. [D] Saucony Sport - https://sauconysport.com (원본: 사용성) [URL 재검증]
+171. [D] Reebok Active - https://reebokactive.com (원본: 사용성) [URL 재검증]
+172. [D] Puma Running - https://pumarunning.com (원본: 사용성) [URL 재검증]
+173. [D] Norrøna Outdoor - https://norrønaoutdoor.com (원본: 사용성) [URL 재검증]
+174. [D] Nike Trail - https://niketrail.com (원본: 사용성) [URL 재검증]
+175. [D] New Balance Active - https://newbalanceactive.com (원본: 사용성) [URL 재검증]
+176. [D] Mizuno Running - https://mizunorunning.com (원본: 사용성) [URL 재검증]
+177. [D] Merrell Sport - https://merrellsport.com (원본: 사용성) [URL 재검증]
+178. [D] Fjällräven Outdoor - https://fjällrävenoutdoor.com (원본: 사용성) [URL 재검증]
+179. [D] Brooks Running - https://brooksrunning.com (원본: 사용성) [URL 재검증]
+180. [D] Asics Sportstyle - https://asicssportstyle.com (원본: 사용성) [URL 재검증]
+181. [D] and Wander Outdoor - https://andwanderoutdoor.com (원본: 사용성) [URL 재검증]
+182. [D] Altra Running - https://altrarunning.com (원본: 사용성) [URL 재검증]
+183. [D] Snow Peak Apparel - https://snowpeakapparel.com (원본: 사용성) [URL 재검증]
+184. [D] Salomon Lab - https://salomonlab.com (원본: 사용성) [URL 재검증]
+185. [D] Salewa Mountain - https://salewamountain.com (원본: 사용성) [URL 재검증]
+186. [D] Phenix Ski - https://phenixski.com (원본: 사용성) [URL 재검증]
+187. [D] Peak Performance Ski - https://peakperformanceski.com (원본: 사용성) [URL 재검증]
+188. [D] Oboz Footwear - https://obozfootwear.com (원본: 사용성) [URL 재검증]
+189. [D] Nanga Down - https://nangadown.com (원본: 사용성) [URL 재검증]
+190. [D] Mammut Swiss - https://mammutswiss.com (원본: 사용성) [URL 재검증]
+191. [D] KJUS Alpine - https://kjusalpine.com (원본: 사용성) [URL 재검증]
+192. [D] Keen Footwear - https://keenfootwear.com (원본: 사용성) [URL 재검증]
+193. [D] Hoka Skyward - https://hokaskyward.com (원본: 사용성) [URL 재검증]
+194. [D] Hanwag Trekking - https://hanwagtrekking.com (원본: 사용성) [URL 재검증]
+195. [D] Goldwin Ski - https://goldwinski.com (원본: 사용성) [URL 재검증]
+196. [D] Goldwin 0 - https://goldwin0.com (원본: 사용성) [URL 재검증]
+197. [D] Dynafit Alpine - https://dynafitalpine.com (원본: 사용성) [URL 재검증]
+198. [D] Descente ALLTERRAIN - https://descenteallterrain.com (원본: 사용성) [URL 재검증]
+199. [D] Arc'teryx Veilance - https://arcteryxveilance.com (원본: 사용성) [URL 재검증]
+200. [D] Adidas Terrex - https://adidasterrex.com (원본: 사용성) [URL 재검증]
+
+==========================================================================================
+등급별 수량
+==========================================================================================
+S: 20개
+A: 30개
+B: 50개
+C: 50개
+D: 50개
